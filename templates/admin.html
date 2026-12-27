@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HACKER X CONTROL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080609;color:white;font-family:Arial;padding:18px}
+main{max-width:700px;margin:auto}
+h1,h2{color:#ff3158}
+section{background:#170e13;border:1px solid #632033;border-radius:17px;padding:17px;margin:16px 0}
+input,textarea,button{width:100%;padding:12px;margin:7px 0;border-radius:9px;border:1px solid #652033;background:#090609;color:white}
+button{background:#d50935;font-weight:bold}
+.item{border-bottom:1px solid #49202c;padding:12px 0;overflow-wrap:anywhere}
+a{color:#ff8299}
+</style>
+<main>
+<h1>HACKER X / ADMIN</h1>
+<p>لوحة التحكم الرئيسية 🔐</p>
+<section>
+<h2>📰 إضافة خبر</h2>
+<form method="post" action="/admin/news">
+<input name="title" placeholder="عنوان الخبر" maxlength="100" required>
+<textarea name="body" placeholder="تفاصيل الخبر" maxlength="1000" required></textarea>
+<button>نشر الخبر</button>
+</form>
+</section>
+<section>
+<h2>⭐ لعبة الأسبوع</h2>
+<form method="post" action="/admin/featured">
+<input name="title" placeholder="اسم اللعبة" maxlength="100" value="{{featured.title if featured else ''}}" required>
+<textarea name="description" placeholder="وصف اللعبة" maxlength="500">{{featured.description if featured else ''}}</textarea>
+<input name="link" placeholder="رابط معلومات أو تحميل قانوني" value="{{featured.link if featured else ''}}" maxlength="500">
+<button>تحديث لعبة الأسبوع</button>
+</form>
+</section>
+<section>
+<h2>📨 طلبات الألعاب</h2>
+{% for r in requests %}
+<div class="item">
+<strong>{{r.game}}</strong><p>{{r.details}}</p>
+<form method="post" action="/admin/requests/delete/{{r.id}}">
+<button>حذف الطلب</button>
+</form>
+</div>
+{% else %}<p>ما كاين حتى طلب حالياً.</p>{% endfor %}
+</section>
+<section>
+<h2>آخر الأخبار المنشورة</h2>
+{% for n in news %}
+<div class="item">
+<strong>{{n.title}}</strong><p>{{n.body}}</p>
+<form method="post" action="/admin/news/delete/{{n.id}}">
+<button>حذف الخبر</button>
+</form>
+</div>
+{% else %}<p>مازال ما نشرت حتى خبر.</p>{% endfor %}
+</section>
+<section>
+<form method="post" action="/admin/logout"><button>تسجيل الخروج</button></form>
+<a href="/">العودة للموقع</a>
+</section>
+</main>
+</html>

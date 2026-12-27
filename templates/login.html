@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HACKER X ADMIN</title>
+<style>
+body{margin:0;background:#080609;color:white;font-family:Arial;display:grid;place-items:center;min-height:100vh}
+main{background:#160d12;border:1px solid #e50936;border-radius:22px;padding:28px;width:80%;max-width:340px;box-shadow:0 0 30px #e5093644}
+h2{color:#ff3158;text-align:center}
+input,button{box-sizing:border-box;width:100%;padding:14px;margin-top:12px;border-radius:10px;border:1px solid #702035;background:#090609;color:white}
+button{background:#d50935;font-weight:bold}
+p{text-align:center;color:#ff8299}
+</style>
+<main>
+<h2>HACKER X</h2>
+<h3>ADMIN LOGIN 🔐</h3>
+<form method="post">
+<input type="password" name="password" placeholder="كلمة سر الإدارة" required>
+<button>دخول</button>
+</form>
+{% for msg in get_flashed_messages() %}<p>{{msg}}</p>{% endfor %}
+</main>
+</html>

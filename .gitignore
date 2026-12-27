@@ -1,0 +1,8 @@
+admin_config.json
+hacker_x.db
+*.db
+.env
+__pycache__/
+*.pyc
+*.backup.html
+*.before-*.html
