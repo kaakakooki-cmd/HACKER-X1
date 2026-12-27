@@ -8,11 +8,8 @@ if os.path.exists("admin_config.json"):
     with open("admin_config.json", encoding="utf-8") as f:
         config = json.load(f)
 
-ADMIN_PASSWORD_HASH = os.environ.get("ADMIN_PASSWORD_HASH") or config.get("password")
-SECRET_KEY = os.environ.get("SECRET_KEY") or config.get("secret")
-
-if not SECRET_KEY or not ADMIN_PASSWORD_HASH:
-    raise RuntimeError("Missing SECRET_KEY or ADMIN_PASSWORD_HASH")
+ADMIN_PASSWORD_HASH = ""
+SECRET_KEY = os.environ.get("SECRET_KEY") or os.urandom(32)
 
 app = Flask(__name__)
 app.secret_key = SECRET_KEY
@@ -89,6 +86,7 @@ def request_game():
 
 @app.route("/admin", methods=["GET", "POST"])
 def login():
+    return "Admin disabled", 404
     if session.get("admin"):
         return redirect(url_for("dashboard"))
     if request.method == "POST":
