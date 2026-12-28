@@ -60,6 +60,13 @@ small{color:#666}
 
 <section class="hero" id="home">
 <div class="tag">ACCESS GRANTED // YAHIA SYSTEM</div>
+<h3 style="color:#fff;text-shadow:0 0 12px #ff1744">
+WELCOME YAHIA 👑
+</h3>
+<div style="color:#ff496b;margin:15px">
+🟢 SYSTEM ONLINE
+</div>
+<div id="hx-clock" style="color:#aaa;font-size:14px"></div>
 <h1>HACKER X GAMING</h1>
 <p>YOUR GAMING UNIVERSE</p>
 <p>Welcome to the dark side of gaming.</p>
@@ -353,7 +360,7 @@ filterCards();
 {% for message in messages %}<p>{{message}}</p>{% endfor %}
 {% endwith %}
 </section>
-<a href="/admin">دخول الإدارة</a>
+
 </div>
 <!-- END HX-2027-SECTIONS -->
 
@@ -453,5 +460,14 @@ filterCards();
 </script>
 <!-- END HX-WELCOME-2027 -->
 
+<script>
+function updateHXClock(){
+ const el=document.getElementById("hx-clock");
+ if(el) el.textContent="LOCAL TIME: "+
+ new Date().toLocaleString("ar-DZ");
+}
+updateHXClock();
+setInterval(updateHXClock,1000);
+</script>
 </body>
 </html>
