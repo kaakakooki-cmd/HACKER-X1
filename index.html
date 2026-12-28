@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HACKER X GAMING</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080808;color:#eee;font-family:Arial,sans-serif}
+header{background:#111;padding:18px;border-bottom:1px solid #ed123e;position:sticky;top:0;z-index:5}
+.logo{font-size:25px;font-weight:900;color:#ff1744;letter-spacing:2px}
+.logo span{color:white}
+nav{display:flex;gap:9px;overflow-x:auto;margin-top:15px}
+nav a,.btn{white-space:nowrap;text-decoration:none;color:white;background:#211016;border:1px solid #8f1731;padding:10px 13px;border-radius:7px;font-size:13px}
+nav a:hover,.btn:hover{background:#c90032}
+.hero{text-align:center;padding:55px 15px;background:radial-gradient(ellipse,#480014,#080808 70%)}
+.hero h1{font-size:34px;color:#ff1744}
+.hero p{color:#bbb}
+.tag{color:#ff3455;font-size:12px;letter-spacing:3px}
+.search{width:90%;max-width:450px;padding:14px;border:1px solid #a00025;background:#151515;color:white;border-radius:8px;margin-top:15px}
+main{padding:20px;max-width:1050px;margin:auto}
+section{margin:38px 0;scroll-margin-top:115px}
+h2{color:#ff3155}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+.filters button{background:#171717;color:white;border:1px solid #8c1831;padding:10px;border-radius:7px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px}
+.card{background:#141414;border:1px solid #292929;border-radius:12px;overflow:hidden;text-align:center}
+.cover{height:125px;display:flex;align-items:center;justify-content:center;font-size:46px;background:linear-gradient(135deg,#430015,#111,#8b0027);border-bottom:1px solid #9c1230}
+.card-info{padding:13px}
+.card strong{display:block;color:#ff3155;margin-bottom:8px}
+.card p{font-size:12px;color:#aaa}
+.card a{display:inline-block;margin:5px;color:#ff496b;text-decoration:none;border:1px solid #7d1931;padding:8px;border-radius:6px;font-size:12px}
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+.socials a{flex:1;text-align:center;text-decoration:none;color:white;background:#181818;border:1px solid #8f1731;padding:14px;border-radius:8px}
+.eye{text-align:center;padding:30px;background:radial-gradient(#37000f,#101010);border:1px solid #a20c32;border-radius:14px}
+.eye-symbol{font-size:75px;color:#ff1744;text-shadow:0 0 20px red}
+footer{text-align:center;padding:30px 15px;background:#101010;border-top:1px solid #a00025;color:#aaa;line-height:2}
+small{color:#666}
+</style>
+
+    <meta property="og:title" content="HACKER X GAMING">
+    <meta property="og:description" content="Welcome to HACKER X GAMING - NEXT LEVEL 2027">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="static/hacker-x-preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    
+</head>
+<body>
+
+<header>
+<div class="logo">HACKER <span>X</span> GAMING</div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#games">الألعاب</a>
+<a href="#apps">التطبيقات</a>
+<a href="#eye">ILLUMINATI</a>
+<a href="#social">حساباتي</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="tag">ACCESS GRANTED // YAHIA SYSTEM</div>
+<h3 style="color:#fff;text-shadow:0 0 12px #ff1744">
+WELCOME YAHIA 👑
+</h3>
+<div style="color:#ff496b;margin:15px">
+🟢 SYSTEM ONLINE
+</div>
+<div id="hx-clock" style="color:#aaa;font-size:14px"></div>
+<h1>HACKER X GAMING</h1>
+<p>YOUR GAMING UNIVERSE</p>
+<p>Welcome to the dark side of gaming.</p>
+<input class="search" id="search" placeholder="ابحث عن لعبة أو تطبيق..." oninput="filterCards()">
+</section>
+
+<main>
+
+<section id="games">
+<h2>◈ GAME LIBRARY</h2>
+<div class="filters">
+<button onclick="filterType('all')">الكل</button>
+<button onclick="filterType('psp')">PSP</button>
+<button onclick="filterType('ps2')">PS2</button>
+<button onclick="filterType('android')">Android</button>
+</div>
+<div class="grid" id="gameGrid">
+<div class="card" data-type="psp">
+<div class="cover">⚔️</div>
+<div class="card-info">
+<strong>God of War</strong>
+<p>PSP | PPSSPP</p>
+<a href="https://www.ppsspp.org/" target="_blank">المحاكي الرسمي</a>
+</div></div>
+
+<div class="card" data-type="psp">
+<div class="cover">🛡️</div>
+<div class="card-info">
+<strong>Ghost of Sparta</strong>
+<p>PSP | Action</p>
+<a href="https://www.ppsspp.org/" target="_blank">المحاكي الرسمي</a>
+</div></div>
+
+<div class="card" data-type="ps2">
+<div class="cover">🎮</div>
+<div class="card-info">
+<strong>PS2 Collection</strong>
+<p>PlayStation 2</p>
+<a href="https://pcsx2.net/" target="_blank">موقع المحاكي</a>
+</div></div>
+
+<div class="card" data-type="android">
+<div class="cover">📱</div>
+<div class="card-info">
+<strong>Android Games</strong>
+<p>Mobile Gaming</p>
+<a href="https://play.google.com/store/games" target="_blank">اكتشف الألعاب</a>
+</div></div>
+</div>
+</section>
+
+<section id="apps">
+<h2>◈ APPS & TOOLS</h2>
+<div class="grid">
+<div class="card">
+<div class="cover">📦</div>
+<div class="card-info"><strong>F-Droid</strong>
+<p>تطبيقات مجانية ومفتوحة المصدر</p>
+<a href="https://f-droid.org/" target="_blank">زيارة الموقع</a></div>
+</div>
+<div class="card">
+<div class="cover">⚙️</div>
+<div class="card-info"><strong>GitHub</strong>
+<p>برامج ومشاريع مفتوحة المصدر</p>
+<a href="https://github.com/" target="_blank">زيارة الموقع</a></div>
+</div>
+<div class="card">
+<div class="cover">▶️</div>
+<div class="card-info"><strong>Google Play</strong>
+<p>تطبيقات وألعاب أندرويد</p>
+<a href="https://play.google.com/store/apps" target="_blank">زيارة الموقع</a></div>
+</div>
+</div>
+</section>
+
+<section id="eye">
+<h2>◈ SECRET ZONE</h2>
+<div class="eye">
+<div class="eye-symbol">◉</div>
+<h2>ILLUMINATI EYE</h2>
+<p>THE EYE OF MYSTERY</p>
+<p>WELCOME TO THE SECRET ZONE</p>
+</div>
+</section>
+
+<section id="social">
+<h2>◈ CONTACT YAHIA</h2>
+<div class="socials">
+<a href="https://t.me/yahiamili" target="_blank">✈ TELEGRAM</a>
+<a href="https://www.instagram.com/official.yahia.vx7/" target="_blank">◎ INSTAGRAM</a>
+<a href="https://www.facebook.com/search/top?q=Yahia%20Hamdi" target="_blank">f FACEBOOK</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div style="color:#ff1744;font-size:22px;font-weight:bold">HACKER X GAMING</div>
+© 2026 YAHIA — جميع الحقوق محفوظة
+<br>
+Designed with RED HACKER STYLE
+<br><small>Gaming • Technology • Cyber World</small>
+</footer>
+
+<script>
+let selected='all';
+
+function filterCards(){
+let q=document.getElementById('search').value.toLowerCase();
+document.querySelectorAll('#gameGrid .card').forEach(card=>{
+let matches=card.innerText.toLowerCase().includes(q);
+let type=selected==='all'||card.dataset.type===selected;
+card.style.display=matches&&type?'':'none';
+});
+}
+function filterType(type){
+selected=type;
+filterCards();
+}
+</script>
+
+<!-- HACKER-X-SUPPORT-BOT -->
+<style>
+#hx-channel{
+ position:fixed;top:14px;right:14px;z-index:9998;
+ background:linear-gradient(135deg,#ff1744,#850018);
+ color:white;padding:11px 17px;border-radius:30px;
+ text-decoration:none;font-weight:bold;
+ box-shadow:0 0 18px #ff174477;
+}
+#hx-open{
+ position:fixed;bottom:22px;right:18px;z-index:9999;
+ border:1px solid #ff1744;border-radius:50px;
+ background:#13080b;color:white;padding:15px 20px;
+ font-weight:bold;box-shadow:0 0 20px #ff174488;
+}
+#hx-chat{
+ display:none;position:fixed;bottom:85px;right:14px;
+ width:min(340px,calc(100vw - 28px));height:420px;
+ background:#100b0d;color:white;border:1px solid #ff1744;
+ border-radius:18px;z-index:9999;overflow:hidden;
+ box-shadow:0 0 25px #ff174455;
+ font-family:Arial,sans-serif;
+}
+#hx-head{
+ background:linear-gradient(100deg,#8b001b,#e50936);
+ padding:15px;font-weight:bold;display:flex;
+ justify-content:space-between;
+}
+#hx-messages{
+ height:300px;overflow-y:auto;padding:12px;
+ display:flex;flex-direction:column;gap:10px;
+}
+.hx-msg{
+ padding:10px 12px;border-radius:12px;
+ max-width:85%;font-size:14px;line-height:1.5;
+}
+.hx-bot{background:#292024;align-self:flex-start}
+.hx-user{background:#a90028;align-self:flex-end}
+#hx-controls{display:flex;padding:10px;gap:7px}
+#hx-input{
+ flex:1;min-width:0;background:#21171a;color:white;
+ border:1px solid #66303d;border-radius:10px;
+ padding:11px;outline:none;
+}
+#hx-send{
+ background:#e50936;color:white;border:0;
+ border-radius:10px;padding:0 15px;font-weight:bold;
+}
+</style>
+
+<a id="hx-channel" href="https://t.me/KrPorts" target="_blank">
+📢 KR PORTS
+</a>
+
+<button id="hx-open" type="button">💬 اسأل البوت</button>
+
+<div id="hx-chat">
+ <div id="hx-head">
+  <span>🤖 HACKER X SUPPORT</span>
+  <button id="hx-close" style="background:none;border:0;color:white;font-size:20px">×</button>
+ </div>
+ <div id="hx-messages">
+  <div class="hx-msg hx-bot">
+   مرحبا بيك في HACKER X GAMING 🔥<br>
+   اسقسي على الألعاب أو التطبيقات أو التحميل أو القناة.
+  </div>
+ </div>
+ <div id="hx-controls">
+  <input id="hx-input" placeholder="اكتب سؤالك هنا...">
+  <button id="hx-send">إرسال</button>
+ </div>
+</div>
+
+<script>
+(() => {
+ const chat = document.getElementById("hx-chat");
+ const open = document.getElementById("hx-open");
+ const close = document.getElementById("hx-close");
+ const input = document.getElementById("hx-input");
+ const messages = document.getElementById("hx-messages");
+ const send = document.getElementById("hx-send");
+
+ open.onclick = () => chat.style.display = "block";
+ close.onclick = () => chat.style.display = "none";
+
+ function reply(q) {
+  q = q.toLowerCase();
+
+  if (q.includes("قناة") || q.includes("تلغرام") || q.includes("تيليغرام"))
+   return 'القناة الرسمية هي KR PORTS. اضغط على زر KR PORTS الموجود في الموقع للدخول إليها.';
+  if (q.includes("لعبة") || q.includes("العاب") || q.includes("ألعاب"))
+   return 'روح لقسم الألعاب في الموقع، واختار اللعبة اللي تحب تعرف معلومات عليها.';
+  if (q.includes("تحميل") || q.includes("نزل") || q.includes("تنزيل"))
+   return 'اختار اللعبة المتاحة، ثم اضغط رابط التحميل الموجود معها. استعمل الروابط الموثوقة فقط.';
+  if (q.includes("تطبيق") || q.includes("تطبيقات"))
+   return 'روح لقسم التطبيقات في الموقع، تلقى روابط المصادر المتاحة.';
+  if (q.includes("تواصل") || q.includes("اتصال") || q.includes("صاحب"))
+   return 'تقدر تتواصل مع صاحب الموقع من قسم التواصل الموجود في الصفحة.';
+  if (q.includes("مرحبا") || q.includes("سلام"))
+   return 'مرحبا بيك! 👋 كيفاش نقدر نعاونك في الموقع؟';
+  if (q.includes("شكرا"))
+   return 'العفو! مرحبا بيك دائماً في HACKER X GAMING ❤️';
+
+  return 'ما فهمتش سؤالك مليح. نقدر نعاونك في الألعاب، التطبيقات، التحميل، أو قناة KR PORTS.';
+ }
+
+ function addMessage(text, type) {
+  const div = document.createElement("div");
+  div.className = "hx-msg " + type;
+  div.textContent = text;
+  messages.appendChild(div);
+  messages.scrollTop = messages.scrollHeight;
+ }
+
+ function submit() {
+  const q = input.value.trim();
+  if (!q) return;
+  addMessage(q, "hx-user");
+  input.value = "";
+  setTimeout(() => addMessage(reply(q), "hx-bot"), 350);
+ }
+
+ send.onclick = submit;
+ input.addEventListener("keydown", e => {
+  if (e.key === "Enter") submit();
+ });
+})();
+</script>
+<!-- END HACKER-X-SUPPORT-BOT -->
+
+
+
+<!-- HACKER-X STATIC SECTIONS -->
+<div class="hx2027">
+
+<section>
+<h2>⭐ لعبة الأسبوع</h2>
+<h3>قريباً في HACKER-X</h3>
+<p>ترقبوا أحدث الألعاب والإضافات.</p>
+</section>
+
+<section>
+<h2>📰 آخر الأخبار</h2>
+<div class="news">
+<strong>HACKER-X ONLINE</strong>
+<p>مرحباً بكم في عالم الألعاب والتكنولوجيا.</p>
+</div>
+</section>
+
+<section id="hx-request">
+<h2>🎮 اطلب لعبة</h2>
+<p>اكتب اسم اللعبة والتفاصيل، ثم أرسل طلبك عبر تيليغرام.</p>
+<form id="hx-request-form">
+<input id="hx-game" maxlength="100" placeholder="اسم اللعبة" required>
+<textarea id="hx-details" maxlength="500" placeholder="معلومات إضافية (اختياري)"></textarea>
+<button type="submit">إرسال الطلب إلى تيليغرام ✈</button>
+</form>
+<p id="hx-request-status"></p>
+</section>
+
+</div>
+<!-- END HACKER-X STATIC SECTIONS -->
+
+
+<!-- HX-WELCOME-2027 -->
+<style>
+#hx-welcome-2027{
+ position:fixed;inset:0;z-index:999999;
+ display:flex;align-items:center;justify-content:center;
+ padding:22px;overflow:hidden;
+ background:
+ radial-gradient(ellipse at 50% 45%,#450817 0%,#17070d 42%,#050407 78%);
+ color:white;text-align:center;font-family:Arial,sans-serif;
+}
+#hx-welcome-2027:before,#hx-welcome-2027:after{
+ content:"";position:absolute;width:280px;height:280px;
+ border:1px solid #ff174455;border-radius:50%;
+ animation:hx-pulse 4s infinite;
+}
+#hx-welcome-2027:after{width:390px;height:390px;animation-delay:1s}
+@keyframes hx-pulse{
+ 0%{transform:scale(.7);opacity:0}
+ 50%{opacity:.8}
+ 100%{transform:scale(1.35);opacity:0}
+}
+.hx-welcome-content{position:relative;z-index:2;max-width:500px}
+.hx-welcome-logo{
+ font-size:clamp(35px,9vw,65px);font-weight:1000;
+ letter-spacing:2px;color:#fff;
+ text-shadow:0 0 12px #ff1744,0 0 35px #ff1744;
+ animation:hx-glow 2s ease-in-out infinite alternate;
+}
+@keyframes hx-glow{
+ from{text-shadow:0 0 8px #ff1744}
+ to{text-shadow:0 0 18px #ff1744,0 0 45px #ff1744}
+}
+.hx-welcome-line{
+ width:110px;height:3px;margin:22px auto;
+ background:#ff1744;box-shadow:0 0 15px #ff1744;
+}
+.hx-welcome-sub{font-size:19px;color:#ffdce3;line-height:1.8}
+.hx-welcome-tag{
+ display:inline-block;margin:15px 0;padding:8px 16px;
+ border:1px solid #ff3158;border-radius:30px;
+ color:#ff8da5;font-size:12px;letter-spacing:3px;
+}
+#hx-enter{
+ display:block;margin:24px auto 0;padding:15px 34px;
+ border:1px solid #ff526f;border-radius:12px;
+ background:linear-gradient(110deg,#a9002b,#ff1744);
+ color:white;font-size:17px;font-weight:bold;
+ box-shadow:0 0 22px #ff174477;cursor:pointer;
+ transition:.25s;
+}
+#hx-enter:active{transform:scale(.96)}
+#hx-welcome-2027.hx-hide{
+ opacity:0;visibility:hidden;pointer-events:none;
+ transition:opacity .5s,visibility .5s;
+}
+.hx-welcome-foot{margin-top:35px;color:#8d6670;font-size:11px}
+@media(prefers-reduced-motion:reduce){
+ #hx-welcome-2027:before,#hx-welcome-2027:after,
+ .hx-welcome-logo{animation:none}
+}
+</style>
+
+<div id="hx-welcome-2027">
+ <div class="hx-welcome-content">
+  <div style="font-size:42px;margin-bottom:12px">🎮</div>
+  <div class="hx-welcome-logo">HACKER X</div>
+  <div style="font-size:19px;font-weight:bold;color:#ff3158;letter-spacing:5px">
+   GAMING
+  </div>
+  <div class="hx-welcome-line"></div>
+  <div class="hx-welcome-sub">
+   مرحبا بيك في عالم الألعاب<br>
+   اكتشف ألعابك المفضلة واستمتع بالتجربة
+  </div>
+  <div class="hx-welcome-tag">NEXT LEVEL • 2027</div>
+  <button id="hx-enter" type="button">دخول إلى الموقع　➜</button>
+  <div class="hx-welcome-foot">HACKER X GAMING © 2027</div>
+ </div>
+</div>
+
+<script>
+(function(){
+ const screen=document.getElementById("hx-welcome-2027");
+ const enter=document.getElementById("hx-enter");
+ try{
+   if(sessionStorage.getItem("hxWelcomeSeen")==="yes")
+     screen.classList.add("hx-hide");
+ }catch(e){}
+ enter.addEventListener("click",function(){
+   screen.classList.add("hx-hide");
+   try{sessionStorage.setItem("hxWelcomeSeen","yes")}catch(e){}
+ });
+})();
+</script>
+<!-- END HX-WELCOME-2027 -->
+
+<script>
+function updateHXClock(){
+ const el=document.getElementById("hx-clock");
+ if(el) el.textContent="LOCAL TIME: "+
+ new Date().toLocaleString("ar-DZ");
+}
+updateHXClock();
+setInterval(updateHXClock,1000);
+</script>
+</body>
+</html>
+
+<script>
+document.getElementById("hx-request-form").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const game = document.getElementById("hx-game").value.trim();
+  const details = document.getElementById("hx-details").value.trim();
+
+  if (!game) return;
+
+  const message =
+    "🎮 HACKER-X GAME REQUEST\n" +
+    "Game: " + game + "\n" +
+    "Details: " + (details || "No additional details");
+
+  const url = "https://t.me/share/url?url=" +
+    encodeURIComponent(location.href) +
+    "&text=" + encodeURIComponent(message);
+
+  window.open(url, "_blank");
+  document.getElementById("hx-request-status").textContent =
+    "افتح تيليغرام واختر المحادثة لإرسال طلبك.";
+});
+</script>
